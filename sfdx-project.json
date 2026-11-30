@@ -1,9 +1,10 @@
 {
   "packageDirectories": [
-    {
-      "path": "force-app",
-      "default": true
-    }
+    { "path": "force-app/main", "default": true },
+    { "path": "force-app/sales" },
+    { "path": "force-app/service" },
+    { "path": "force-app/portal" },
+    { "path": "force-app/integration" }
   ],
   "name": "SALESFORCE PROJECT",
   "namespace": "",

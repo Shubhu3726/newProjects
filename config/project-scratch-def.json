@@ -1,13 +1,22 @@
 {
-  "orgName": "Demo company",
+  "orgName": "VoltEdge Dev",
   "edition": "Developer",
-  "features": ["EnableSetPasswordInApi"],
+  "features": ["Communities", "ServiceCloud", "Knowledge"],
   "settings": {
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true
     },
-    "mobileSettings": {
-      "enableS1EncryptedStoragePref2": false
+    "communitiesSettings": {
+      "enableNetworksEnabled": true
+    },
+    "knowledgeSettings": {
+      "enableKnowledge": true
+    },
+    "omniChannelSettings": {
+      "enableOmniChannel": true
+    },
+    "entitlementSettings": {
+      "enableEntitlements": true
     }
   }
 }

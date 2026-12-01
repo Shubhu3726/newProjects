@@ -9,6 +9,9 @@
     "communitiesSettings": {
       "enableNetworksEnabled": true
     },
+    "quoteSettings": {
+      "enableQuote": true
+    },
     "knowledgeSettings": {
       "enableKnowledge": true
     },

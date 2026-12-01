@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Core read and sales access for sales representatives.</description>
+    <label>Sales Representative</label>
+    <permissionSets>VE_Core_Read</permissionSets>
+    <permissionSets>VE_Sales_Access</permissionSets>
+</PermissionSetGroup>

@@ -52,4 +52,8 @@
         <viewAllFields>true</viewAllFields>
         <object>Installation_Site__c</object>
     </objectPermissions>
+     <userPermissions>
+        <enabled>true</enabled>
+        <name>LightningExperienceUser</name>
+    </userPermissions>
 </PermissionSet>

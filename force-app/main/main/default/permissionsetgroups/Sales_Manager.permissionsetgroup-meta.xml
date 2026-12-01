@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Core read, sales, and manager delete access.</description>
+    <label>Sales Manager</label>
+    <permissionSets>VE_Core_Read</permissionSets>
+    <permissionSets>VE_Sales_Access</permissionSets>
+    <permissionSets>VE_Manager_Extras</permissionSets>
+</PermissionSetGroup>

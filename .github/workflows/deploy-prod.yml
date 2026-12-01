@@ -1,0 +1,30 @@
+name: Deploy to PROD
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Salesforce CLI
+        run: npm install --global @salesforce/cli
+
+      - name: Log in to PROD org
+        run: |
+          echo "${{ secrets.PROD_SFDX_AUTH_URL }}" > authurl.txt
+          sf org login sfdx-url --sfdx-url-file authurl.txt --alias prod --set-default
+          rm authurl.txt
+
+      - name: Deploy source
+        run: sf project deploy start --target-org prod --test-level RunLocalTests --wait 30

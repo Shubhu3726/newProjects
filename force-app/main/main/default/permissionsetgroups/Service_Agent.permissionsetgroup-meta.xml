@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Core read and service access for service agents.</description>
+    <label>Service Agent</label>
+    <permissionSets>VE_Core_Read</permissionSets>
+    <permissionSets>VE_Service_Access</permissionSets>
+</PermissionSetGroup>
